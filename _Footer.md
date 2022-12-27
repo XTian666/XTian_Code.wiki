@@ -1,5 +1,0 @@
-[数据结构第一节——栈.md](https://github.com/XTian666/XTian_Code/files/10309503/default.md)
-[数据结构第二节——队列.md](https://github.com/XTian666/XTian_Code/files/10309504/default.md)
-[数据结构第三节——链表（1）.md](https://github.com/XTian666/XTian_Code/files/10309505/1.md)
-[三、数据结构第三节——链表（2）.md](https://github.com/XTian666/XTian_Code/files/10309506/2.md)
-[四、数据结构第四节——二叉树（知识点）.md](https://github.com/XTian666/XTian_Code/files/10309507/default.md)
